@@ -1,0 +1,5 @@
+checks:
+  - name: master-hits-target
+    run: "sh code/make_fixture.sh /tmp/lp_fx.mp4 && sh code/master.sh /tmp/lp_fx.mp4 /tmp/lp_fx_m.mp4 && sh code/measure.sh /tmp/lp_fx_m.mp4 | python3 -c \"import sys; v=float(sys.stdin.read()); print('OK' if abs(v+14)<=1.0 else 'BAD %s'%v)\""
+    timeout: 120
+    expect_stdout: "OK"

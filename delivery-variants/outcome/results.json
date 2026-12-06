@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 13.27
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:18:49",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ffmpeg-local",
+        "run": "r_8adcfa142c",
+        "secs": 5.11
+      },
+      {
+        "at": "2026-12-04T00:19:47",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ffmpeg-local",
+        "run": "r_82733a5b7e",
+        "secs": 6.03
+      },
+      {
+        "at": "2026-12-04T18:02:37",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ffmpeg-local",
+        "run": "r_e690968618",
+        "secs": 22.47
+      },
+      {
+        "at": "2026-12-04T18:03:11",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ffmpeg-local",
+        "run": "r_07db60850c",
+        "secs": 33.82
+      },
+      {
+        "at": "2026-12-04T18:03:33",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ffmpeg-local",
+        "run": "r_78b794238a",
+        "secs": 22.19
+      },
+      {
+        "at": "2026-12-04T18:19:20",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ffmpeg-local",
+        "run": "r_4883006ea2",
+        "secs": 7.57
+      },
+      {
+        "at": "2026-12-04T18:19:28",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ffmpeg-local",
+        "run": "r_aff7415ff6",
+        "secs": 8.4
+      },
+      {
+        "at": "2026-12-04T18:19:37",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ffmpeg-local",
+        "run": "r_53f45a888f",
+        "secs": 8.55
+      },
+      {
+        "at": "2026-12-06T14:55:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "ffmpeg-local",
+        "run": "r_2d200d5d58",
+        "secs": 5.33
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "ffmpeg-local",
+    "run": "r_2d200d5d58",
+    "secs": 5.33,
+    "total": 1
+  }
+}

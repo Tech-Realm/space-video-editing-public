@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.04
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:18:42",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "manual",
+        "run": "r_2fa4197699",
+        "secs": 0.03
+      },
+      {
+        "at": "2026-12-04T00:19:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "manual",
+        "run": "r_6da5513ed2",
+        "secs": 0.04
+      },
+      {
+        "at": "2026-12-04T18:02:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "manual",
+        "run": "r_f49f31ad3f",
+        "secs": 0.1
+      },
+      {
+        "at": "2026-12-04T18:02:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "manual",
+        "run": "r_48a5ed4608",
+        "secs": 0.05
+      },
+      {
+        "at": "2026-12-04T18:02:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "manual",
+        "run": "r_afb7a51769",
+        "secs": 0.06
+      },
+      {
+        "at": "2026-12-04T18:19:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "manual",
+        "run": "r_c9a890c3c6",
+        "secs": 0.03
+      },
+      {
+        "at": "2026-12-04T18:19:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "manual",
+        "run": "r_42b8ef74ed",
+        "secs": 0.03
+      },
+      {
+        "at": "2026-12-04T18:19:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "manual",
+        "run": "r_9d8970c51b",
+        "secs": 0.03
+      },
+      {
+        "at": "2026-12-06T14:54:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "manual",
+        "run": "r_83bb113f8a",
+        "secs": 0.03
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "manual",
+    "run": "r_83bb113f8a",
+    "secs": 0.03,
+    "total": 1
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.09
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:18:42",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-local",
+        "run": "r_37551f5c80",
+        "secs": 0.05
+      },
+      {
+        "at": "2026-12-04T00:19:39",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-local",
+        "run": "r_3eed5b20b6",
+        "secs": 0.06
+      },
+      {
+        "at": "2026-12-04T18:02:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-local",
+        "run": "r_21c8013c55",
+        "secs": 0.17
+      },
+      {
+        "at": "2026-12-04T18:02:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-local",
+        "run": "r_dc5fe7c74d",
+        "secs": 0.12
+      },
+      {
+        "at": "2026-12-04T18:02:14",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-local",
+        "run": "r_4977be59b3",
+        "secs": 0.1
+      },
+      {
+        "at": "2026-12-04T18:19:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-local",
+        "run": "r_7daa1c2997",
+        "secs": 0.07
+      },
+      {
+        "at": "2026-12-04T18:19:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-local",
+        "run": "r_36ba590b23",
+        "secs": 0.07
+      },
+      {
+        "at": "2026-12-04T18:19:10",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-local",
+        "run": "r_ba4c94414d",
+        "secs": 0.09
+      },
+      {
+        "at": "2026-12-06T14:54:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "whisper-local",
+        "run": "r_fd988c8b15",
+        "secs": 0.05
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "whisper-local",
+    "run": "r_fd988c8b15",
+    "secs": 0.05,
+    "total": 1
+  }
+}

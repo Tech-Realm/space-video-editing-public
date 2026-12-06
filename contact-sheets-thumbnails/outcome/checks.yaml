@@ -1,0 +1,5 @@
+checks:
+  - name: sheet-made
+    run: "sh code/make_fixture.sh /tmp/lp_s.mp4 && sh code/sheet.sh /tmp/lp_s.mp4 /tmp/lp_sheet.jpg 2.0 && test -s /tmp/lp_sheet-cut.jpg && echo ok"
+    timeout: 120
+    expect_stdout: "ok"

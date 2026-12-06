@@ -1,0 +1,29 @@
+name: delivery-variants
+version: 1.0.0
+category: video-media
+summary: "Make the standard delivery files from a master: a <3 MB Upwork preview (540x960 two-pass) and a <=16 MB WhatsApp copy, with size checks."
+needs: {env: [], tools: [ffmpeg]}
+tested_with: [claude-opus-4, gpt-5]
+license: MIT
+rights: "Our own written spec and code (TechRealm)."
+status: tested
+public_candidate: true
+routes:
+  - id: ffmpeg-local
+    cost: local
+    run: "sh code/variants.sh master.mp4 outdir"
+    needs: {tools: [ffmpeg], env: []}
+    note: "free, runs on any machine with ffmpeg"
+sources: ["cherry:mem-adnan-video-tools-and-apis"]
+level: L2
+outcome_id: "delivery-variants"
+outcome: "Make the standard delivery files from a master: a <3 MB Upwork preview (540x960 two-pass) and a <=16 MB WhatsApp copy, with size checks."
+inputs: "see spec/SPEC.md Steps"
+tools: "ffmpeg"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+evidence: "outcome/results.json"
+compatibility: "macOS 15+ (author machine); others untested"
+paid_required: false
+own_route: ffmpeg-local
+authored_by: agent:content

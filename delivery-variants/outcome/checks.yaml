@@ -1,0 +1,5 @@
+checks:
+  - name: variants-sizes
+    run: "sh code/make_fixture.sh /tmp/lp_v.mp4 && ffmpeg -v error -y -i /tmp/lp_v.mp4 -vf scale=1080:1920 -c:a copy /tmp/lp_v916.mp4 && sh code/variants.sh /tmp/lp_v916.mp4 /tmp | python3 -c \"import sys; s=[int(l.split()[0]) for l in sys.stdin]; print('OK' if s[0]<3e6 and s[1]<16e6 else 'BAD')\""
+    timeout: 180
+    expect_stdout: "OK"

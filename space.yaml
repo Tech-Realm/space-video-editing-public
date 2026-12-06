@@ -1,0 +1,9 @@
+id: video-editing-public
+title: "Video editing (public packs)"
+category: video-media
+category_title: "Video & media"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the video-editing space: 6 complete public packs."
+license: MIT
+env: [GROQ_API_KEY]

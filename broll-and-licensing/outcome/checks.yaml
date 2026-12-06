@@ -1,0 +1,4 @@
+checks:
+  - name: licence-log
+    run: "python3 code/licence_log.py /tmp/lp_notes.md https://example.com/clip 'Pexels License' /tmp/snap.png"
+    expect_stdout: "logged"

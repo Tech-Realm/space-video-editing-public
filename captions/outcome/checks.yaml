@@ -1,0 +1,8 @@
+checks:
+  - name: cut-aware-srt
+    run: "python3 code/captions.py outcome/fixtures/words.json outcome/fixtures/cuts.txt /tmp/lp_caps.srt && python3 -c \"import re;t=open('/tmp/lp_caps.srt').read();print('blocks',len(re.findall('-->',t)))\""
+    expect_regex: "blocks [3-9]"
+rubric:
+  - "Captions never change size."
+  - "Inside safe zone in every shot."
+  - "Whisper on the final mix matches the script."

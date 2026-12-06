@@ -1,0 +1,5 @@
+checks:
+  - name: crop-dims
+    run: "sh code/make_fixture.sh /tmp/lp_c.mp4 && sh code/crop916.sh /tmp/lp_c.mp4 /tmp/lp_c916.mp4"
+    timeout: 120
+    expect_stdout: "1080,1920"
